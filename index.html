@@ -28,7 +28,7 @@
 </head>
 <body>
   <h1>Color Snake — Privacy Policy</h1>
-  <p class="updated">Last updated: December 2026</p>
+  <p class="updated">Last updated: 25 December 2026</p>
 
   <p>
     Color Snake ("the app") is a game with a global leaderboard and optional
@@ -46,8 +46,9 @@
       email, or any other personal information.
     </li>
     <li>
-      <strong>A display name you choose.</strong> If you enter a name in
-      Settings, it's shown publicly next to your score on the leaderboards.
+      <strong>A display name and avatar you choose.</strong> If you enter a
+      name or make an avatar in the app, they're shown publicly next to your
+      score on the leaderboards, and your name is saved with your game results.
       Don't use your real name or any other personal information as your
       display name if you'd rather it stay private.
     </li>
@@ -56,7 +57,9 @@
       sends your score, level reached, how long you played, and how the game
       ended (for example, the snake crashed or you quit). For each Duel match
       it sends the difficulty, the result, the gold earned, and the match
-      length. This is used for the global and weekly leaderboards and to
+      length. For Endless games it also sends details such as your longest
+      snake, matches and gold earned. When you open or use the Daily Spin, it
+      sends the prize and your spin streak. This is used for the global and weekly leaderboards and to
       understand where players get stuck so the game can be improved.
     </li>
     <li>
@@ -68,6 +71,50 @@
   <p>
     This data is stored with Supabase, which hosts the app's database on our
     behalf. We don't sell it, and we don't share it with anyone else.
+  </p>
+
+  <h2>Play data (analytics)</h2>
+  <p>
+    Newer versions of the app also send play data to <strong>PostHog</strong>,
+    an analytics service that stores it on servers in the European Union. It
+    shows us where players get stuck and what they enjoy, and we use it only
+    to improve the game, not for ads. It includes:
+  </p>
+  <ul>
+    <li>
+      <strong>What happens in the game,</strong> such as opening the app,
+      starting or ending a game, making a match, finishing a level, opening a
+      screen, using the Daily Spin, or changing a skin
+    </li>
+    <li>
+      <strong>Whether optional ads work,</strong> such as an ad being offered,
+      watched, or failing to load
+    </li>
+    <li>
+      <strong>How reminders are used,</strong> such as whether you allow
+      notifications, tap a reminder, come back after one, or turn them off
+    </li>
+    <li>
+      <strong>Basic technical details:</strong> Android or iOS and its version,
+      the app version, and your screen size
+    </li>
+    <li>
+      <strong>A random ID</strong> made on your device, so we can tell that
+      events come from the same player without knowing who that is
+    </li>
+  </ul>
+  <p>
+    Play data doesn't include your display name, avatar, leaderboard account,
+    email or location, and your IP address isn't saved with it. In the EEA,
+    the UK and Switzerland, the random ID isn't stored on your device and
+    changes each time the app starts.
+  </p>
+  <p>
+    <strong>You can turn this off</strong> at any time in the app under
+    Settings &rarr; Share Play Data. The app then stops sending play data.
+    This switch doesn't affect the leaderboards and game results described
+    above. You can read more in
+    <a href="https://posthog.com/privacy">PostHog's Privacy Policy</a>.
   </p>
 
   <h2>Ads</h2>
@@ -112,9 +159,9 @@
 
   <h2>What stays on your device</h2>
   <p>
-    Your gold balance, owned/equipped skins, sound and music settings, daily
-    spin streak, and personal best stats are stored locally on your device
-    and are not sent anywhere.
+    Your gold balance, the list of skins and avatar parts you own, and your
+    sound and music settings are stored only on your device and are not sent
+    anywhere.
   </p>
 
   <h2>What the app does <em>not</em> do</h2>
@@ -137,7 +184,9 @@
     To request that your game data and leaderboard entries be deleted,
     contact us at the email below. Since accounts are anonymous, please
     mention your display name and approximate score so we can find the right
-    entries. Data collected by Google for ads is handled under Google's
+    entries. Play data sent to PostHog isn't connected to your display name or
+    leaderboard account, so we normally can't tell which of it is yours; you can
+    stop it in Settings as described above. Data collected by Google for ads is handled under Google's
     policies linked above.
   </p>
 
